@@ -1,9 +1,10 @@
 <!doctype html>
 <html lang="pt-br">
     <head>
-        <title>Postagens e Notícias</title>
+        <title>Player One</title>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Press+Start+2P&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
         <script src="assets/js/jquery-3.7.1.min.js" type="text/javascript"></script>
         <script src="assets/js/bootstrap.bundle.min.js" type="text/javascript"></script>
         <link href="assets/css/bootstrap.min.css" rel="stylesheet" type="text/css"/>
@@ -16,7 +17,7 @@
                 <nav class="navbar navbar-expand-lg bg-success-subtle">
                     <div class="container-fluid">
                         <a class="navbar-brand" href="index">
-                            <img src="assets/img/cursos.png" alt="Bootstrap" width="80" height="55">
+                            <span class="marca">PLAYER<span>ONE</span></span>
                         </a>
                         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
                             <span class="navbar-toggler-icon"></span>
